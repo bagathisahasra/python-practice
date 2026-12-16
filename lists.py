@@ -1,0 +1,11 @@
+a = [1, 2]
+a.append(3); a.insert(0, 0); a.pop()
+print(a)
+print([a * a for a in range(2)])
+print(sorted([3, 1, 2], reverse=True))
+a.extend([4,5])
+print(a)
+a.remove(2)
+print(a)
+print(a.pop(0))
+print(a)
